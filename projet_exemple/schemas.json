@@ -1,0 +1,2 @@
+{"fiches": {"id_fiche": "id", "site": "key", "gravite": "int", "date_fiche": "date", "cout": "int"},
+ "interventions": {"id_intervention": "id", "site": "key", "duree_h": "int"}}
